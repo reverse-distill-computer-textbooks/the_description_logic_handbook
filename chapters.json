@@ -1,0 +1,97 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Why give classes a logic?",
+    "part": "2003 edition · Introduction"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. A working description logic",
+    "part": "2003 edition · Theory"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Where inference becomes expensive",
+    "part": "2003 edition · Theory"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Translating between representation systems",
+    "part": "2003 edition · Theory"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. What expressive description logics can say",
+    "part": "2003 edition · Theory"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. New language features and reasoning tasks",
+    "part": "2003 edition · Theory"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Build a usable knowledge-representation system",
+    "part": "2003 edition · Implementation"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Generations of implemented reasoners",
+    "part": "2003 edition · Implementation"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Making reasoners faster",
+    "part": "2003 edition · Implementation"
+  },
+  {
+    "file": "docs/10.md",
+    "title": "10. Modeling a domain with concepts and roles",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/11.md",
+    "title": "11. Representing software knowledge",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/12.md",
+    "title": "12. Reasoning about product configurations",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/13.md",
+    "title": "13. Medical terminologies as knowledge systems",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/14.md",
+    "title": "14. Semantics for digital collections and the Web",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/15.md",
+    "title": "15. Connecting language with formal knowledge",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/16.md",
+    "title": "16. Ontologies over databases",
+    "part": "2003 edition · Applications"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix A. A reader's notation reference",
+    "part": "2003 edition · Appendix"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
